@@ -60,14 +60,14 @@
 <body>
   <div class="card">
     <h1>Hệ Thống Gia Phả</h1>
-    <p>Đang chuyển tới: <strong>http://103.249.117.232:47213/</strong><br />Tự động mở sau <span id="sec">3</span> giây...</p>
+    <p>Đang chuyển tới: <strong>http://103.249.117.232:47213/</strong><br />Tự động mở sau <span id="sec">0</span> giây...</p>
     <a class="btn" id="goBtn" href="http://103.249.117.232:47213/">Mở trang ngay</a>
     <div class="note">Nếu tự chuyển không chạy, bấm nút phía trên.</div>
   </div>
 
   <script>
     const targetUrl = "http://103.249.117.232:47213/";
-    let left = 3;
+    let left = 0;
     const secEl = document.getElementById("sec");
     const timer = setInterval(() => {
       left -= 1;
