@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="refresh" content="0; url=http://103.249.117.232:47213/" />
   <title>Gia Phả — Đang chuyển hướng</title>
   <style>
     body {
@@ -56,27 +57,16 @@
       color: #777;
     }
   </style>
+  <script>
+    window.location.replace("http://103.249.117.232:47213/");
+  </script>
 </head>
 <body>
   <div class="card">
     <h1>Hệ Thống Gia Phả</h1>
-    <p>Đang chuyển tới: <strong>http://103.249.117.232:47213/</strong><br />Tự động mở sau <span id="sec">0</span> giây...</p>
+    <p>Đang chuyển tới: <strong>http://103.249.117.232:47213/</strong></p>
     <a class="btn" id="goBtn" href="http://103.249.117.232:47213/">Mở trang ngay</a>
     <div class="note">Nếu tự chuyển không chạy, bấm nút phía trên.</div>
   </div>
-
-  <script>
-    const targetUrl = "http://103.249.117.232:47213/";
-    let left = 0;
-    const secEl = document.getElementById("sec");
-    const timer = setInterval(() => {
-      left -= 1;
-      if (secEl) secEl.textContent = left;
-      if (left <= 0) {
-        clearInterval(timer);
-        window.location.href = targetUrl;
-      }
-    }, 1000);
-  </script>
 </body>
 </html>
